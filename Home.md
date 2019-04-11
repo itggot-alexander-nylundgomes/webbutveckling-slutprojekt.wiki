@@ -1,3 +1,13 @@
+## 2019-04-11
+# Vad gick bra?
+Jag kom igång med designen och fick en held del av skiss arbetet gjort. 
+
+# Vad gick mindre bra?
+Det var svårt att välja vilka färger jag ville använda till sidan men har för tillfället en bas, den kan dock kommas att ändras. Det var också extremt svårt att komma igång men nu är den tuffaste delen gjord iallafall.
+
+# Vad ska jag göra nästa gång?
+Fortsätta på skisserna.
+
 ## 2019-04-04
 
 # Vad gick bra?
