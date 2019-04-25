@@ -1,3 +1,13 @@
+## 2019-04-25
+# Vad gick bra?
+Jag kom väldigt långt med skisserna men inte riktigt hela vägen.
+
+# Vad gick mindre bra?
+Att veta vad jag skulle göra med alla pixel real estate på desktop versionen. Jag fick dock insperation från lite olika ställen och fick till en bra mall på det hela.
+
+# Vad ska jag göra nästa gång?
+Göra färdigt skisserna.
+
 ## 2019-04-11
 # Vad gick bra?
 Jag kom igång med designen och fick en held del av skiss arbetet gjort. 
