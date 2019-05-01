@@ -1,3 +1,13 @@
+## 2019-05-01
+# Vad gick bra?
+Jag började koda första sidan. Jag lyckades få till väldigt bra lösningar på vissa delar ex headerns ikoner. Jag skrev deras css på ett sätt som gör det extremt lätt ifall jag skulle vilja lägga till fler ikoner. Hade jag velat detta hade jag inte ens behövt skriva någon ny css. Detta lyckades jag med genom paddings och att positionera ikonerna med float istället för att positionera dom med ex left: 100%; eller liknande. 
+
+# Vad gick mindre bra?
+Jag fick väldigt mycket problem med menyns transitions. De funkar inte som de ska och dessutom utvidgas sidan pga menyns positionering. Jag tror att det kan ganska lätt lösas med att sätta overflow-x till hidden. Dock testade jag det på bodyn men utan resultat. 
+
+# Vad ska jag göra nästa gång?
+Lösa de ovanstående problemen och vidareutveckla sidan.
+
 ## 2019-04-25
 # Vad gick bra?
 Jag kom väldigt långt med skisserna men inte riktigt hela vägen.
