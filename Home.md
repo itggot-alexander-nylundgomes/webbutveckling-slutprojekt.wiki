@@ -1,5 +1,15 @@
 ## 2019-05-01
 # Vad gick bra?
+Jag lyckades få till menyn på nästan exakt det sättet jag ville. Det jag ska försöka ändra nästa gång är att placera menyn rätt, alltså under headern. 
+
+#Vad gick mindre bra?
+Det tog onödigt mycket tid att få meny att fungera och därmed förlorade jag runt 45 min som jag kunde lagt på annat. 
+
+#Vad ska du göra nästa gång?
+Göra färdigt menyn, göra första sidan snyggare och börja utveckla de andra sidorna som hemsidan ska bestå av.
+
+## 2019-05-01
+# Vad gick bra?
 Jag började koda första sidan. Jag lyckades få till väldigt bra lösningar på vissa delar ex headerns ikoner. Jag skrev deras css på ett sätt som gör det extremt lätt ifall jag skulle vilja lägga till fler ikoner. Hade jag velat detta hade jag inte ens behövt skriva någon ny css. Detta lyckades jag med genom paddings och att positionera ikonerna med float istället för att positionera dom med ex left: 100%; eller liknande. 
 
 # Vad gick mindre bra?
