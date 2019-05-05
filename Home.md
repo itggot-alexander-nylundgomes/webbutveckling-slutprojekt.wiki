@@ -1,3 +1,13 @@
+2019-05-05
+# Vad gick bra? 
+Jag fick till dropwdown menyn på ett bra sätt som jag ville. Den ligger nu bakom headern men fortfarande framför framside bilden. Detta tog extremt mycket tid förra gången och var en grej som tog väldigt lång tid att fixa. Problemet var att menyn har en position absolute medans framside bilden inte hade en bestämd position. Jag fattad ealdrig varför det inte funkade förra gången eftersom jag tyckte att alla z-index var rätt (vilket dom egentligen var) men nu visade sig då att problemet var positioneringen. Jag lyckades även få till "Populära spel" menyn på ett ok sätt. Jag vill ju att när man trycker på "mera" knappen så ska det komma massa fler artiklar. Jag krävde dock att transition skulle fungera men detta blev problematiskt eftersom lådan som alla artiklar ligger i hade först en fixerad höjd men blev sedan tack vare en js funktion tilldelad en klass med "heigth: auto". Här justeras då höjden till att passa alla artiklar och användaren får känslan att massa fler artiklar kommer fram ur tomma intet. Detta blev problematiskt eftersom det inte går att använda transition på auto-höjd, man måste ha ett bestämt värde. Jag googlade på det och det visade sig att det enda sättet för att få samma effekt är att skriva en stor del js. Vet ej om jag har tid för tid, just nu har jag fixerade värden vilket funkar ok men heigth auto hade varit mycket bättre då man kan lägga till fler artiklar utan att skriva om massa kod.
+
+# Vad gick sämre?
+Det jag hade problem med var som sagt artikel-sidan men också länkar. Jag har försökt länka till andra sidor av hemsidan med hjälp av a taggen men inget funkar. Jag har absolut ingen aning vad som kan orsaka detta. Länken är blå vilket tyder på att den "vet" att den är en länk, om jag följer länken så kommer jag till rätt sida och jag har jämfört med tidigare projekt (vilket länkarna är identiska till) men ändå så funkar det inte.
+
+# Vad ska jag göra nästa gång?
+Lösa mitt problem med länkarna och skapa nästa sida till hemsidan.
+
 ## 2019-05-01
 # Vad gick bra?
 Jag lyckades få till menyn på nästan exakt det sättet jag ville. Det jag ska försöka ändra nästa gång är att placera menyn rätt, alltså under headern. 
