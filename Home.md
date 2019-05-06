@@ -1,3 +1,13 @@
+## 2019-05-06
+# Vad gick bra?
+Jag fortsatte utveckla bibliotekssidan. Jag fick länkar att fugera som dom ska på ikoner men inte text av någon anledning.
+
+# Vad gick sämre?
+Jag lyckades inte få till länkarna i dropdown menyn att fungera. Dessutom höll github på och jag trodde att jag förlorat hela arbetet men det löste sig.
+
+# Vad ska jag göra nästa gång?
+Få till länkarna!
+
 2019-05-05
 # Vad gick bra? 
 Jag fick till dropwdown menyn på ett bra sätt som jag ville. Den ligger nu bakom headern men fortfarande framför framside bilden. Detta tog extremt mycket tid förra gången och var en grej som tog väldigt lång tid att fixa. Problemet var att menyn har en position absolute medans framside bilden inte hade en bestämd position. Jag fattad aldrig varför det inte funkade förra gången eftersom jag tyckte att alla z-index var rätt (vilket dom egentligen var) men nu visade sig då att problemet var positioneringen. För att lösa detta behövde jag bara ge framside bilden "position: relative" och så var det löst. Jag lyckades även få till "Populära spel" menyn på ett ok sätt. Jag vill ju att när man trycker på "mera" knappen så ska det komma massa fler artiklar. Jag krävde dock att transition skulle fungera men detta blev problematiskt eftersom lådan som alla artiklar ligger i hade först en fixerad höjd men blev sedan tack vare en js funktion tilldelad en klass med "heigth: auto". Här justeras då höjden till att passa alla artiklar och användaren får känslan att massa fler artiklar kommer fram ur tomma intet. Detta blev problematiskt eftersom det inte går att använda transition på auto-höjd, man måste ha ett bestämt värde. Jag googlade på det och det visade sig att det enda sättet för att få samma effekt är att skriva en stor del js. Vet ej om jag har tid för tid, just nu har jag fixerade värden vilket funkar ok men heigth auto hade varit mycket bättre då man kan lägga till fler artiklar utan att skriva om massa kod.
