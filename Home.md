@@ -1,3 +1,13 @@
+## 2019-05-09
+# Vad gick bra?
+Jag lyckades rensa upp mitt extremt komplicerade nätverk av z-index och insåg att min tanke om att ha dropdown menyn i profilikonen inte kommer funka utan alla z-index. Därför har jag valt att placera menyn utanför headern. Detta löser alla problem jag haft med z-index men leder mig till ett nytt problem jag måste ta hand om. Det är hur jag ska placera menyn på ett bra sätt så den är precis under ikonen, oavsett vilken enhet man använder. Jag vill inte definera platsen med hjälp av hårdkodade pixel margins, dock kan jag använda mig av ett grid i headern som är identiskt med ett grid under. Där kan jag definera placeringar med hjälp av procent och på så sätt undvika hårdkodade pixel placeringar.
+
+# Vad gick sämre?
+Mina lösningar öppnade upp nya problem, dock är det problem som är lite lättare att lösa. Jag började även utveckla spel sidorna som användaren har köpt. Jag försökte göra en launcher knapp med en JS funktion där, vid ett tryck, skulle kolla dens inre html och jämföra den i en if sats. Därefter beroende på vilket svar den får, skulle den visa en laddnings animation som sedan visar ett felmeddelande. Detta funkade dock inte och jag har inte den blekaste aning varför då jag i tidigare projekt lyckats utan problem med nästan exakt samma funktion.
+
+#Vad ska jag göra nästa gång?
+Fortsätta utveckla sidorna, lösa js funktionen och utveckla färdigt headern.
+
 ##2019-05-09
 #Vad gick bra?
 Jag löste alla problem jag hade tidigare och har för tillfället inga problem att lösa i framtiden. 
