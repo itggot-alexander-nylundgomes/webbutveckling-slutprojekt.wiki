@@ -1,3 +1,13 @@
+##2019-05-09
+#Vad gick bra?
+Jag löste alla problem jag hade tidigare och har för tillfället inga problem att lösa i framtiden. 
+
+# Vad gick sämre?
+Jag kom inte så långt som jag behövde komma. Jag har en lång väg kvar trots att det är lite tid kvar.
+
+#Vad ska jag göra nästa gång?
+Utveckla store sidan, bildredigera samt göra pc versionen.
+
 ## 2019-05-06
 # Vad gick bra?
 Jag fortsatte utveckla bibliotekssidan. Jag fick länkar att fugera som dom ska på ikoner men inte text av någon anledning.
