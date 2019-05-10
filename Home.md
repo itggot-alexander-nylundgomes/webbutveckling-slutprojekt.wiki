@@ -1,3 +1,13 @@
+##2019-05-10
+#Vad gick bra?
+Jag gjorde nästan färdigt hela min mobilversion av appen. Majoriteten av bildbehandlingen är genomförd och det som saknas nu är store-sidan. 
+
+#Vad gick sämre?
+Jag lyckades inte få till dropwdown menyn. Jag testade flera olika sätt, bland annat de listade nedanför samt att skapa en extra identisk header som ligger ovanför den normala headern vilket skulle ge uppfattningen om att den låg bakom menyn men detta funkade inte så bra.
+
+#Vad ska jag göra nästa gång?
+Göra färdigt mobilversionen, lösa dropwdown menyn samt starta pc versionen.
+
 ## 2019-05-09
 # Vad gick bra?
 Jag lyckades rensa upp mitt extremt komplicerade nätverk av z-index och insåg att min tanke om att ha dropdown menyn i profilikonen inte kommer funka utan alla z-index. Därför har jag valt att placera menyn utanför headern. Detta löser alla problem jag haft med z-index men leder mig till ett nytt problem jag måste ta hand om. Det är hur jag ska placera menyn på ett bra sätt så den är precis under ikonen, oavsett vilken enhet man använder. Jag vill inte definera platsen med hjälp av hårdkodade pixel margins, dock kan jag använda mig av ett grid i headern som är identiskt med ett grid under. Där kan jag definera placeringar med hjälp av procent och på så sätt undvika hårdkodade pixel placeringar.
