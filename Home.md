@@ -1,11 +1,11 @@
-##2019-05-10
-#Vad gick bra?
-Jag gjorde nästan färdigt hela min mobilversion av appen. Majoriteten av bildbehandlingen är genomförd och det som saknas nu är store-sidan. 
+## 2019-05-10
+# Vad gick bra?
+Jag gjorde nästan färdigt hela min mobilversion av appen. Majoriteten av bildbehandlingen är genomförd och det som saknas nu är store-sidan. Jag lyckades också lösa mitt problem med dropwdown menyn. För att lösa problemet skapade jag en till header som saknade menyn och gav den position absolute. Sedan gav jag den ett högt z-index och placerade den ovanför menyn. Detta ger illusionen om att menyn ligger bakom headern när den riktigt header egentligen bara ligger bakom.
 
-#Vad gick sämre?
-Jag lyckades inte få till dropwdown menyn. Jag testade flera olika sätt, bland annat de listade nedanför samt att skapa en extra identisk header som ligger ovanför den normala headern vilket skulle ge uppfattningen om att den låg bakom menyn men detta funkade inte så bra.
+# Vad gick sämre?
+Jag kom inte så långt som jag behövde göra.
 
-#Vad ska jag göra nästa gång?
+# Vad ska jag göra nästa gång?
 Göra färdigt mobilversionen, lösa dropwdown menyn samt starta pc versionen.
 
 ## 2019-05-09
