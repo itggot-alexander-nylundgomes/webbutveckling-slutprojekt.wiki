@@ -1,6 +1,16 @@
+## 2019-05-12
+# Vad gick bra?
+Jag utvecklade majoriteten av första sidan till pc-versionen. Jag använda mig av hover i menyn vilket blev väldigt snyggt. 
+
+# Vad gick sämre?
+Jag hann inte med ens i närheten av vad jag skulle gjort. De andra sidorna är helt oanvändbara på pc versionen och det går inte att lösa med de cirka 10 min jag har kvar innan deadlinen. Jag hade inga större problem dock. Först var det mycket som låg huller om buller i pc versionen men jag gav de element som endast skulle finnas på mobil verisonen en egen klass och stängde av dom med "display: none;". Där de behövs är de påsatta med "display:block;"
+
+# Vad ska du göra nästa gång?
+Med tanke på att det inte finns någon tid kan jag inte göra så mycket. Annars hade jag vidareutvecklat pc versionen och rensat upp och städat min kod.
+
 ## 2019-05-10
 # Vad gick bra?
-Jag gjorde nästan färdigt hela min mobilversion av appen. Majoriteten av bildbehandlingen är genomförd och det som saknas nu är store-sidan. Jag lyckades också lösa mitt problem med dropwdown menyn. För att lösa problemet skapade jag en till header som saknade menyn och gav den position absolute. Sedan gav jag den ett högt z-index och placerade den ovanför menyn. Detta ger illusionen om att menyn ligger bakom headern när den riktigt header egentligen bara ligger bakom.
+Jag gjorde nästan färdigt hela min mobilversion av appen. Majoriteten av bildbehandlingen är genomförd och det som saknas nu är store-sidan. Jag lyckades också lösa mitt problem med dropwdown menyn. För att lösa problemet skapade jag en till header som saknade menyn och gav den position absolute. Sedan gav jag den ett högt z-index och placerade den ovanför menyn. Detta ger illusionen om att menyn ligger bakom headern när den riktiga headern egentligen bara ligger bakom.
 
 # Vad gick sämre?
 Jag kom inte så långt som jag behövde göra.
