@@ -1,3 +1,40 @@
+## 2019-05-26
+# Vad gick bra?
+Jag har strukturerat upp arbetet som jag behöver göra i delkategorier. Dessa är följande:
+1. Fonter
+- välja ut olika fonter, både seriffer och sans seriffer
+-skriva mer information på spelsidorna
+-lägga padding på text och hitta information hur man stilar texten på ett bra sätt
+
+2. Fler komponenter
+- lägga till footer på alla sidor
+- Lägga till en about sida
+- lägga till en "liknande artiklar" meny
+- skapa bildgallerier
+
+3. Anpassning av bilder
+- kolla igenom så att alla har rätt storlekar och passande namn
+- ändra till rätt filformat där det blivit fel
+- skriva rätt enheter, på vissa ställen måste bilderna vara skrivna i pixlar för att undvika att de dras ut
+- fler bilder
+
+4. Klasser
+- strukturera upp all HTML samt CSS
+- ändra klassnamn där det behövs
+- använda smarta selectorer för att minska antalet klasser och ids. 
+
+5. Anpassa bra för enheter
+- se till så att alla sidor funkar på responsive läget
+
+Jag lyckades bocka av vissa delar på min lista som t.ex vissa delar på punkt 3. Jag har mest fokuserat på del 2 och har kommit en bra bit på vägen. Dock tar det lång tid för att få allt och funka på alla enheter. 
+
+# Vad gick sämre?
+Allt tar väldigt lång tid vilket är mitt största problem just nu. Jag har märkt att margin auto funkar väldigt dåligt på många ställen, speciellt på enheter med korta breddar.
+
+# Vad ska jag göra nästa gång? 
+Försöka bli klar med punkt två vilket är den tyngsta delen i arbetet.
+
+
 ## 2019-05-12
 # Vad gick bra?
 Jag utvecklade majoriteten av första sidan till pc-versionen. Jag använda mig av hover i menyn vilket blev väldigt snyggt. 
