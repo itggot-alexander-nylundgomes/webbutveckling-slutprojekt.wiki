@@ -1,3 +1,13 @@
+## 2019-05-27
+# Vad gick bra?
+Jag blev nästan färdig med den nya och förbättrade store-sidan till mobilversionen. Den blev skitsnygg och fungerar utmärkt på alla enheter. Jag lärde mig ett bra knep för att mörka ner background-image vilket gjorde att även fast bilderna är små, så sticker de tydligt ut. Detta är också tack vare den vita skuggningen. Dock är bilderna väldigt små och jag hade velat kunna ha ett sätt som förstorar och öppnar ett bildgalleri med alla bilderna som visas fast i mycket större skala. Detta är dok ganska mycket mer jobb så jag vet inte om det är värt att prioritera. På min sida finns det flera bilder som tekniskt är för stora på vissa enheter vilket gör att sidan laddar in mer data än vad som egentligen behövs för vissa enheter. Detta har jag valt att göra med mening dock eftersom det blir väldigt snyggt på alla enheter. Det tydligaste exemplet på detta är den rosa blommiga bakgrunden på första sidan. 
+
+# Vad gick sämre?
+Det var extremt svårt att få store-sidan att fungera på alla enheter. Antingen försvann huvud delen av produktsidorna, alltså bilderna och texten eller så var bakgrundsbilderna jättesmå och såg bara fult ut. Jag löste detta genom att sätta max-width 500px på bakgrundsbilderna (vilket är det normala för bilderna) och sedan width: inherit. Detta löste problemet och det fungerar nu utmärkt. Dock tror jag att marginen hos main sidan är lite skev vilket stör jättemycket. Det är typ 2px skillnad men när man väl ser det är det omöjligt att slita blicken från. Detta borde dock inte vara så svårt att fixa.
+
+# Vad ska du göra nästa gång?
+Fortsätta göra färdigt store sidan, kanske finslipa produktsidorna lite grann och kanske kanske göra en snyggare version av bibliotekssidan. 
+
 ## 2019-05-26
 # Vad gick bra?
 Jag har strukturerat upp arbetet som jag behöver göra i delkategorier. Dessa är följande:
